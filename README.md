@@ -1,10 +1,34 @@
-# Hi, I’m Sumit Kumar 👋
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=230&section=header&text=Sumit%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20in%20Training%20%7C%20M.Tech%20in%20Artificial%20Intelligence&descAlignY=60&descSize=16" alt="Sumit Kumar AI engineering banner" />
+
+<a href="https://github.com/panditsumit8825">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+practical+AI+and+computer+vision+projects;Learning+deeply+%7C+Building+consistently+%7C+Documenting+clearly;Open+to+AI%2FML+and+software+engineering+internships" alt="Typing introduction" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=panditsumit8825&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/panditsumit8825?style=flat-square&color=06b6d4&label=FOLLOWERS" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/panditsumit8825?style=flat-square&color=f59e0b&label=STARS" alt="GitHub stars" />
+</p>
+
+</div>
+
+## Hi, I’m Sumit Kumar 👋
 
 ### AI Engineer in Training · M.Tech in Artificial Intelligence at IIEST Shibpur
 
 I’m building toward a career in AI engineering by combining machine-learning foundations, computer vision, Python development, and strong problem-solving skills. I enjoy turning technical concepts into practical projects that are clear, useful, and easy to improve.
 
 Currently, I’m focused on developing a portfolio that demonstrates how I learn, experiment, and build intelligent software.
+
+<div align="center">
+
+| 🤖 AI / ML | 👁️ Computer Vision | 🧠 Problem Solving |
+| :---: | :---: | :---: |
+| Building practical learning projects | Real-time OpenCV + MediaPipe systems | Python, C++, and DSA practice |
+
+</div>
 
 ## What I work with
 
@@ -66,3 +90,7 @@ profile = {
 I’m open to learning opportunities, AI/ML projects, and internship conversations. If you’re working on machine learning, computer vision, or software engineering, feel free to explore my repositories and connect with me on GitHub.
 
 ⭐ Thanks for visiting my profile!
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=120&section=footer" alt="Profile footer" />
+</div>
