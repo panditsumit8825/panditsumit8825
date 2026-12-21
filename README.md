@@ -6,12 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+practical+AI+and+computer+vision+projects;Learning+deeply+%7C+Building+consistently+%7C+Documenting+clearly;Open+to+AI%2FML+and+software+engineering+internships" alt="Typing introduction" />
 </a>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=panditsumit8825&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/panditsumit8825?style=flat-square&color=06b6d4&label=FOLLOWERS" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/panditsumit8825?style=flat-square&color=f59e0b&label=STARS" alt="GitHub stars" />
-</p>
-
 </div>
 
 ## Hi, I’m Sumit Kumar 👋
